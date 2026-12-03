@@ -1,0 +1,8 @@
+{
+  "format": "AEEA/1",
+  "node": "j",
+  "layers": [
+    "layer-1",
+    "layer-2"
+  ]
+}
